@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Deadline Reminder </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- FORM PAGE -->
+  <div id="formPage">
+    <h1>⏰ Deadline Reminder </h1>
+    <p>Never miss your assignments again</p>
+
+    <input type="text" id="task" placeholder="Assignment / Project Name">
+    <input type="datetime-local" id="deadline">
+
+    <button id="submitBtn">Add Deadline</button>
+  </div>
+
+  <!-- THANK YOU PAGE -->
+  <div id="thankPage">
+    <h1>✅ Added Successfully!</h1>
+    <p>Your deadline has been saved.</p>
+
+    <button onclick="goBack()">Add Another</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
